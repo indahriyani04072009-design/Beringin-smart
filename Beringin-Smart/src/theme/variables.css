@@ -1,0 +1,162 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+/* ===== BERINGIN SMART - SOFT PINK SUPER CUTE ===== */
+
+:root {
+  --ion-color-primary: #e8a3c2;
+  --ion-color-primary-rgb: 232, 163, 194;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #cc8fac;
+  --ion-color-primary-tint: #edb0cb;
+
+  --ion-color-secondary: #f5c6dc;
+  --ion-color-tertiary: #f9dce9;
+
+  --ion-background-color: #fff8fc;
+  --ion-text-color: #765568;
+}
+
+ion-app {
+  background: #fff8fc;
+  color: #765568;
+}
+
+ion-content {
+  --background: linear-gradient(
+    160deg,
+    #fff9fc 0%,
+    #fff0f6 55%,
+    #fff7fa 100%
+  );
+}
+
+ion-header ion-toolbar {
+  --background: #ffe8f2 !important;
+  --color: #95657f !important;
+  --border-color: transparent;
+  box-shadow: 0 4px 14px #e8a3c222;
+}
+
+ion-title {
+  color: #95657f !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.3px;
+}
+
+ion-card {
+  --background: #ffffff;
+  color: #765568;
+  border: 1px solid #f9e1ec;
+  border-radius: 27px !important;
+  box-shadow: 0 8px 22px #e8a3c222 !important;
+  overflow: hidden;
+  margin: 15px 4px;
+}
+
+ion-card-header {
+  padding: 20px 20px 10px;
+}
+
+ion-card-title {
+  color: #986782 !important;
+  font-weight: 800 !important;
+}
+
+ion-card-subtitle {
+  color: #c18ba7 !important;
+  font-weight: 600;
+}
+
+ion-card-content {
+  color: #866d7e;
+  line-height: 1.7;
+}
+
+ion-button {
+  --background: #e8a3c2;
+  --background-hover: #d991b3;
+  --color: #ffffff;
+  --border-radius: 22px;
+  --box-shadow: 0 6px 14px #e8a3c244;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.2px;
+}
+
+ion-button[color="secondary"] {
+  --background: #f5c6dc;
+  --color: #95657f;
+}
+
+ion-input,
+ion-select,
+ion-textarea {
+  --background: #fffafd;
+  --color: #765568;
+  --placeholder-color: #c5a9ba;
+  --highlight-color-focused: #e8a3c2;
+  border: 1.5px solid #f5dce8;
+  border-radius: 19px;
+  margin: 10px 0;
+}
+
+ion-chip {
+  --background: #ffedf5;
+  --color: #b17c99;
+  border-radius: 16px;
+  font-weight: 700;
+}
+
+ion-badge {
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-weight: 700;
+}
+
+ion-list {
+  background: transparent !important;
+}
+
+ion-item {
+  --background: #fffafd;
+  --color: #765568;
+  --border-color: #f8e5ee;
+  border-radius: 17px;
+  margin: 5px 0;
+}
+
+ion-fab-button {
+  --background: #e8a3c2;
+  --color: #ffffff;
+  --border-radius: 23px;
+  --box-shadow: 0 6px 15px #e8a3c255;
+}
+
+ion-toast {
+  --background: #ffe8f2;
+  --color: #95657f;
+  --border-radius: 20px;
+}
+
+ion-checkbox {
+  --checkbox-background-checked: #e8a3c2;
+  --border-color-checked: #e8a3c2;
+}
+
+ion-radio {
+  --color-checked: #e8a3c2;
+}
+
+@media (max-width: 576px) {
+  ion-card {
+    border-radius: 25px !important;
+    margin: 13px 2px;
+  }
+
+  ion-card-title {
+    font-size: 20px;
+  }
+}
+ion-content {
+  --background: pink !important;
+}
